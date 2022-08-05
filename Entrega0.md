@@ -32,6 +32,6 @@ Se debe realizar una investigación de las entregas de los grupos del año previ
 | 3 | Grupo 3: <br> **Organizat - Organización de eventos** | Idea creativa y útil, sobre todo en el ámbito educativo y laboral ya que permitiría distribuir las tareas equitativamente. | Por lo que vimos en la entrega nro. 1, es una idea que tiene mucha competencia. | (Sitio funcionando, pero no pudimos loguearnos) |
 | 4 | Grupo 4: <br> **Rafaela Colabora** | No hay una competencia directa de un sitio de estas características en la ciudad de Rafaela. | Sólo los administradores pueden publicar noticias. | (Sitio cancelado) |
 | 5 | Grupo 5: <br> **Canjes** | Hay pocos sitios destinados al canje y no aplican en este país. | Hoy en día el canje no es tan usado como la compra y venta. | (Sitio no disponible) |
-| 6 | Grupo 6: <br> **Turnos online** |  |  | (Sitio funcionando, pero no pudimos loguearnos) |
+| 6 | Grupo 6: <br> **Turnos online** | Es muy útil cuando no tenemos conocimientos de a qué profesionales podemos acudir. | Por lo que vimos en la entrega 1, no habla de una opción para cancelar turnos, lo cual sería importante para el prestador de servicios. | (Sitio funcionando, pero no pudimos loguearnos) |
 | 7 | Grupo 7: <br> **Trabajos finales UCSE** |  |  |  |
 ###
