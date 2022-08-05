@@ -27,11 +27,11 @@ Se debe realizar una investigación de las entregas de los grupos del año previ
 
 | Ranking | Grupo | Puntos Positivos | Puntos Negativos | Comentarios |
 | :---: | :---: | :--- | :--- | :--- |
-| 1 | Grupo 1: <br> **Huellas a casa** | Por más que existan sitios similares, todo sirve y suma a la hora de encontrar una mascota desaparecida, ya que hay más difusión. | Ya existe un sitio muy similar en la ciudad (ARPA). | (Sitio no implementado) |
-| 2 | Grupo 2: <br> **Compra/venta de libros** | El sitio podría ser usado por lectores individuales y librerías. | La idea no menciona si se pueden comprar o vender libros usados, lo cual sería ecológico y bueno para la economía personal de cada usuario. | (Sitio cancelado) |
-| 3 | Grupo 3: <br> **Organizat - Organización de eventos** | Idea creativa y útil, sobre todo en el ámbito educativo y laboral ya que permitiría distribuir las tareas equitativamente. | Por lo que vimos en la entrega nro. 1, es una idea que tiene mucha competencia. | (Sitio funcionando, pero no pudimos loguearnos) |
+| 5 | Grupo 1: <br> **Huellas a casa** | Por más que existan sitios similares, todo sirve y suma a la hora de encontrar una mascota desaparecida, ya que hay más difusión. | Ya existe un sitio muy similar en la ciudad (ARPA). | (Sitio no implementado) |
+| 6 | Grupo 2: <br> **Compra/venta de libros** | El sitio podría ser usado por lectores individuales y librerías. | La idea no menciona si se pueden comprar o vender libros usados, lo cual sería ecológico y bueno para la economía personal de cada usuario. | (Sitio cancelado) |
+| 2 | Grupo 3: <br> **Organizat - Organización de eventos** | Idea creativa y útil, sobre todo en el ámbito educativo y laboral ya que permitiría distribuir las tareas equitativamente. | Por lo que vimos en la entrega nro. 1, es una idea que tiene mucha competencia. | (Sitio funcionando, pero no pudimos loguearnos) |
 | 4 | Grupo 4: <br> **Rafaela Colabora** | No hay una competencia directa de un sitio de estas características en la ciudad de Rafaela. | Sólo los administradores pueden publicar noticias. | (Sitio cancelado) |
-| 5 | Grupo 5: <br> **Canjes** | Hay pocos sitios destinados al canje y no aplican en este país. | Hoy en día el canje no es tan usado como la compra y venta. | (Sitio no disponible) |
-| 6 | Grupo 6: <br> **Turnos online** | Es muy útil cuando no tenemos conocimientos de a qué profesionales podemos acudir. | Por lo que vimos en la entrega 1, no habla de una opción para cancelar turnos, lo cual sería importante para el prestador de servicios. | (Sitio funcionando, pero no pudimos loguearnos) |
-| 7 | Grupo 7: <br> **Trabajos finales UCSE** |  |  |  |
+| 7 | Grupo 5: <br> **Canjes** | Hay pocos sitios destinados al canje y no aplican en este país. | Hoy en día el canje no es tan usado como la compra y venta. | (Sitio no disponible) |
+| 3 | Grupo 6: <br> **Turnos online** | Es muy útil cuando no tenemos conocimientos de a qué profesionales podemos acudir. | Por lo que vimos en la entrega 1, no habla de una opción para cancelar turnos, lo cual sería importante para el prestador de servicios. | (Sitio funcionando, pero no pudimos loguearnos) |
+| 1 | Grupo 7: <br> **Trabajos finales UCSE** | El único sitio que después de un año sigue permitiendo el registro de usuarios. Aún no existe un sitio con estas características en UCSE. | Sólo se puede ir hacia adelante y hacia atrás mediante las flechas del navegador, no hay posibilidad desde el sitio. | (sitio funcionando) |
 ###
