@@ -27,13 +27,13 @@ Además, solo los emprendedores, estando logueados, tendrán la posibilidad de i
 
 3. Revisión previa: Se debe realizar una investigación de las entregas de los grupos del año previo (pueden encontrar los enlaces a los sitios desplegados en esta misma wiki) y por cada grupo se debe indicar al menos algo positivo y algo negativo. Por último, se debe elaborar un ranking decreciente de acuerdo a una valoración personal de todos los integrantes del grupo. Nota: en caso de encontrar algún inconveniente detallar de qué se trata y no incluir el grupo en el ranking.
 
-| Ranking | Grupo | Puntos Positivos | Puntos Negativos |
-| --- | --- | --- | --- |
-| 1 | Grupo 1: Huellas a casa (sitio no implementado) | por más que existan sitios similares, todo sirve y suma a la hora de encontrar una mascota desaparecida, ya que hay más difusión. | ya existe un sitio muy similar en la ciudad (ARPA). |
-| 2 | Grupo 2: Compra/venta de libros (sitio cancelado) |  | la idea no menciona si se pueden comprar o vender libros usados, lo cual sería ecológico y bueno para la economía personal de cada usuario. |
-| 3 | Grupo 3: Organizat - Organización de eventos |  |  |
-| 4 | Grupo 5: Rafaela Colabora |  |  |
-| 5 | Grupo 6: Turnos online |  |  |
-| 6 | Grupo 7: Comunidad Educativa |  |  |
-| 7 | Grupo 4: Trabajos finales UCSE |  |  |
+| Ranking | Grupo | Puntos Positivos | Puntos Negativos | Comentarios |
+| --- | --- | --- | --- | --- |
+| 1 | Grupo 1: Huellas a casa | Por más que existan sitios similares, todo sirve y suma a la hora de encontrar una mascota desaparecida, ya que hay más difusión. | Ya existe un sitio muy similar en la ciudad (ARPA). | (sitio no implementado) |
+| 2 | Grupo 2: Compra/venta de libros | El sitio podría ser usado por lectores individuales y librerías. | La idea no menciona si se pueden comprar o vender libros usados, lo cual sería ecológico y bueno para la economía personal de cada usuario. | (sitio cancelado) |
+| 3 | Grupo 3: Organizat - Organización de eventos | Idea creativa y útil, sobre todo en el ámbito educativo y laboral ya que permitiría distribuir las tareas equitativamente. | Por lo que vimos en la entrega nro. 1, es una idea que tiene mucha competencia. | (sitio funcionando, pero no pudimos loguearnos) |
+| 4 | Grupo 5: Rafaela Colabora | no hay una competencia directa de un sitio de estas características en la ciudad de Rafaela. | sólo los administradores pueden publicar noticias. | (sitio cancelado) |
+| 5 | Grupo 6: Turnos online |  |  |  |
+| 6 | Grupo 7: Comunidad Educativa |  |  | |
+| 7 | Grupo 4: Trabajos finales UCSE |  |  | |
 ### 
