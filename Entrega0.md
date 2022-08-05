@@ -1,17 +1,14 @@
 # TP_Grupo1_IngWeb
-
-## 2022 Entrega0
-
-### Entrega 0
-1. Integrantes y repositorio: Deben enviar al grupo de la cátedra un mail indicando el número de grupo, los integrantes de cada grupo y el enlace al repositorio donde realizarán las entregas.
-
+## Entrega0 - 2022
+### 1. Integrantes y repositorio: 
+Deben enviar al grupo de la cátedra un mail indicando el número de grupo, los integrantes de cada grupo y el enlace al repositorio donde realizarán las entregas.
 Paula Cassina, Mauro Cominotti, Florencia Giay, Gonzalo Knoll
 https://github.com/FlorenciaGiay/TP_IW_Cassina_Cominotti_Giay_Knoll
 
-2. Validación de la idea: Proponer en el grupo de la cátedra una idea de aplicación/sitio/comunidad que quieran desarrollar durante el transcurso de la asignatura. Los docentes tienen que aceptar la idea.
+### 2. Validación de la idea: 
+Proponer en el grupo de la cátedra una idea de aplicación/sitio/comunidad que quieran desarrollar durante el transcurso de la asignatura. Los docentes tienen que aceptar la idea.
 
 <!-- #### Idea: Rafaela Emprende
-
 Nuestra idea consiste en un sitio o comunidad web destinado a los artesanos y otros emprendedores de Rafaela y de los pueblos cercanos (Susana, Roca, etc.). También para los ciudadanos en general, es decir, los que no son emprendedores, sino que están interesados en conocer los emprendimientos.
 Los emprendedores podrían crear un perfil de su emprendimiento con su información, redes, contacto y fotos. Luego los perfiles podrían buscarse para visualizarse mediante filtros, nombres, etc. 
 También habría una sección destinada a eventos, que son las ferias que organiza la Municipalidad un domingo o dos al mes, en las plazas o vecinales. Toda la información (fecha, lugar, requisitos, etc.) estaría concentrada en estos eventos que se irían mostrando a medida que un administrador los vaya creando. La idea es que se puedan likear y comentar.
@@ -25,7 +22,8 @@ En otra sección, tanto los emprendedores como los usuarios no emprendedores, si
 Además, solo los emprendedores, estando logueados, tendrán la posibilidad de indicar si asistirán o no al evento. Lo que permitirá crear una lista de asistentes que cualquier tipo de usuario, sin la necesidad de estar logueado, podrá visualizar. Por otra parte, una vez que un emprendedor se anota en un evento, el mismo aparecerá de manera informativa en su perfil, permitiendo a los usuarios, también de esta forma, enterarse a qué ferias asistieron o asistirán. -->
 
 
-3. Revisión previa: Se debe realizar una investigación de las entregas de los grupos del año previo (pueden encontrar los enlaces a los sitios desplegados en esta misma wiki) y por cada grupo se debe indicar al menos algo positivo y algo negativo. Por último, se debe elaborar un ranking decreciente de acuerdo a una valoración personal de todos los integrantes del grupo. Nota: en caso de encontrar algún inconveniente detallar de qué se trata y no incluir el grupo en el ranking.
+### 3. Revisión previa: 
+Se debe realizar una investigación de las entregas de los grupos del año previo (pueden encontrar los enlaces a los sitios desplegados en esta misma wiki) y por cada grupo se debe indicar al menos algo positivo y algo negativo. Por último, se debe elaborar un ranking decreciente de acuerdo a una valoración personal de todos los integrantes del grupo. Nota: en caso de encontrar algún inconveniente detallar de qué se trata y no incluir el grupo en el ranking.
 
 | Ranking | Grupo | Puntos Positivos | Puntos Negativos | Comentarios |
 | --- | --- | --- | --- | --- |
