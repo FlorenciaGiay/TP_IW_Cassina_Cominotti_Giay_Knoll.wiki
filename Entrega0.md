@@ -1,1 +1,39 @@
-...
+# TP_Grupo1_IngWeb
+
+## 2022 Entrega0
+
+### Entrega 0
+1. Integrantes y repositorio: Deben enviar al grupo de la cátedra un mail indicando el número de grupo, los integrantes de cada grupo y el enlace al repositorio donde realizarán las entregas.
+
+Paula Cassina, Mauro Cominotti, Florencia Giay, Gonzalo Knoll
+https://github.com/FlorenciaGiay/TP_IW_Cassina_Cominotti_Giay_Knoll
+
+2. Validación de la idea: Proponer en el grupo de la cátedra una idea de aplicación/sitio/comunidad que quieran desarrollar durante el transcurso de la asignatura. Los docentes tienen que aceptar la idea.
+
+<!-- #### Idea: Rafaela Emprende
+
+Nuestra idea consiste en un sitio o comunidad web destinado a los artesanos y otros emprendedores de Rafaela y de los pueblos cercanos (Susana, Roca, etc.). También para los ciudadanos en general, es decir, los que no son emprendedores, sino que están interesados en conocer los emprendimientos.
+Los emprendedores podrían crear un perfil de su emprendimiento con su información, redes, contacto y fotos. Luego los perfiles podrían buscarse para visualizarse mediante filtros, nombres, etc. 
+También habría una sección destinada a eventos, que son las ferias que organiza la Municipalidad un domingo o dos al mes, en las plazas o vecinales. Toda la información (fecha, lugar, requisitos, etc.) estaría concentrada en estos eventos que se irían mostrando a medida que un administrador los vaya creando. La idea es que se puedan likear y comentar.
+Inclusive pensamos que podría incorporarse la opción de asistir o no (solo para los emprendedores), para poder mostrar la lista de artesanos asistentes en cada evento, y por otra parte los eventos a los que asistió o asistirá un emprendedor en su perfil.
+
+#### Validación de la idea
+Nuestra idea consiste en un sitio web destinado principalmente a los artesanos y otros emprendedores de la ciudad de Rafaela y de los pueblos más cercanos (Susana, Roca, etc.). También estará destinado a los ciudadanos en general, es decir, los que no son emprendedores, sino que están interesados en conocer dichos emprendimientos y sus productos. Cualquiera de estos usuarios podrá registrarse.
+En una sección los emprendedores tendrían la posibilidad de crearse un perfil en el que podrán describir su actividad, adjuntar fotos, información y compartir sus redes. Para esto será necesario estar logueado.
+Estos perfiles podrán buscarse y visualizarse mediante una barra de búsqueda y algunos filtros como por ejemplo: rubro, nombre del emprendimiento, nombre del artesano o emprendedor, etc. Estos se mostrarán, en un principio, de manera reducida en otra sección, desde donde los usuarios podrán seleccionar al emprendimiento que estaban buscando y así acceder al perfil completo. Para esta búsqueda y visualización no será necesario estar logueado.
+En otra sección, tanto los emprendedores como los usuarios no emprendedores, sin la necesidad de estar logueados, tendrían la posibilidad de visualizar eventos que serían las ferias de artesanos que suelen darse en las plazas y/o vecinales. Estos serían publicados por los administradores del sitio (que tendrán como fuente al Ministerio de Cultura de Rafaela y presidentes de las vecinales barriales) y actualizados según sea necesario. Los eventos mostrarán información del lugar, horarios, costos, requisitos y cualquier otro tipo de información que será necesario agregar (que hacer en caso de lluvia, si habrá entretenimiento para los niños, etc.). Sobre cada evento podrán dejarse comentarios y ‘me gustas’ por parte de cualquier usuario (estando logueado).
+Además, solo los emprendedores, estando logueados, tendrán la posibilidad de indicar si asistirán o no al evento. Lo que permitirá crear una lista de asistentes que cualquier tipo de usuario, sin la necesidad de estar logueado, podrá visualizar. Por otra parte, una vez que un emprendedor se anota en un evento, el mismo aparecerá de manera informativa en su perfil, permitiendo a los usuarios, también de esta forma, enterarse a qué ferias asistieron o asistirán. -->
+
+
+3. Revisión previa: Se debe realizar una investigación de las entregas de los grupos del año previo (pueden encontrar los enlaces a los sitios desplegados en esta misma wiki) y por cada grupo se debe indicar al menos algo positivo y algo negativo. Por último, se debe elaborar un ranking decreciente de acuerdo a una valoración personal de todos los integrantes del grupo. Nota: en caso de encontrar algún inconveniente detallar de qué se trata y no incluir el grupo en el ranking.
+
+| Ranking | Grupo | Puntos Positivos | Puntos Negativos |
+| --- | --- | --- | --- |
+| 1 | Grupo 1: Huellas a casa (sitio no implementado) | por más que existan sitios similares, todo sirve y suma a la hora de encontrar una mascota desaparecida, ya que hay más difusión. | ya existe un sitio muy similar en la ciudad (ARPA). |
+| 2 | Grupo 2: Compra/venta de libros (sitio cancelado) |  | la idea no menciona si se pueden comprar o vender libros usados, lo cual sería ecológico y bueno para la economía personal de cada usuario. |
+| 3 | Grupo 3: Organizat - Organización de eventos |  |  |
+| 4 | Grupo 5: Rafaela Colabora |  |  |
+| 5 | Grupo 6: Turnos online |  |  |
+| 6 | Grupo 7: Comunidad Educativa |  |  |
+| 7 | Grupo 4: Trabajos finales UCSE |  |  |
+### 
