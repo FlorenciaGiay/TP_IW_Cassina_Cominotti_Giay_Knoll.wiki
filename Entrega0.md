@@ -4,7 +4,8 @@
 Integrantes: Paula Cassina, Mauro Cominotti, Florencia Giay, Gonzalo Knoll.  
 Repositorio: https://github.com/FlorenciaGiay/TP_IW_Cassina_Cominotti_Giay_Knoll
 
-### 2. Validación de la idea: Rafaela Emprende
+### 2. Validación de la idea: 
+#### Rafaela Emprende:
 Nuestra idea consiste en un sitio o comunidad web destinado a los artesanos y otros emprendedores de Rafaela y de los pueblos cercanos (Susana, Roca, etc.). También para los ciudadanos en general, es decir, los que no son emprendedores, sino que están interesados en conocer los emprendimientos.
 Los emprendedores podrían crear un perfil de su emprendimiento con su información, redes, contacto y fotos. Luego los perfiles podrían buscarse para visualizarse mediante filtros, nombres, etc. 
 También habría una sección destinada a eventos, que son las ferias que organiza la Municipalidad un domingo o dos al mes, en las plazas o vecinales. Toda la información (fecha, lugar, requisitos, etc.) estaría concentrada en estos eventos que se irían mostrando a medida que un administrador los vaya creando. La idea es que se puedan likear y comentar.
