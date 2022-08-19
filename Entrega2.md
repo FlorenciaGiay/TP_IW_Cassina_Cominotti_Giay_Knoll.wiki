@@ -1,0 +1,22 @@
+# TP_Grupo1_IngWeb
+## Entrega2 - 2022
+### Flujo de estados y flujo de páginas de usuarios:
+
+#### Flujo de estados de usuarios:
+![](https://drive.google.com/file/d/1lj1_BvbH9wvkpmNpRSK7M6hpN5h1tM7M/view?usp=sharing)
+
+##### Aclaración sobre los estados de usuario:
+* No registrado: el usuario podrá ver eventos y perfiles pero no interactuar con los mismos (no puede crearse el perfil de emprendedor, ni dejar comentarios en los eventos o valorar otros perfiles).
+* Pendiente Validación: el usuario se ha registrado pero todavía no ha confirmado su cuenta mediante su correo electrónico.
+* Activo: el usuario ya ha confirmado su cuenta y puede realizar todas las funcionalidades que no podía cuando no estaba registrado (ver ítem no registrado).
+* Suspendido: al usuario se le han limitado las funcionalidades, como si no estuviera registrado. Esta suspensión fue por parte del administrador, tras observar un comportamiento inadecuado y repetitivo en el sitio (como comentarios ofensivos).
+* Eliminado: el usuario decide darse de baja del sitio, es decir, elimina su cuenta, por lo tanto si vuelve a ingresar al sitio, pasará al estado no registrado nuevamente.
+
+#### Flujo de páginas de registración y activación de usuarios:
+![](https://drive.google.com/file/d/17ollYhxMhOmBF7DnvMQwibXoUnsSrEpy/view?usp=sharing)
+
+##### Aclaración sobre el proceso de Registración de Usuario:
+Una vez que el usuario accede al Formulario de Registración, carga los datos correctamente y hace click en el botón “Continuar”, seguido de lo cual, en la misma página aparecerá un mensaje informativo indicando que se envió un mail para continuar el proceso de validación de la cuenta. Una vez en el mail recibido, se deberá hacer click en un link de validación que nos redirigirá a la página de Inicio, donde el usuario ya podrá iniciar sesión normalmente.
+ 
+##### Aclaración sobre el proceso de Reestablecer Contraseña:
+Desde la página del Formulario de Iniciar Sesión, haciendo click en el botón “Restablecer Contraseña” se nos dirige a la página del Formulario de Solicitud para Restablecer Contraseña, donde se deberá ingresar el correo y hacer click en el botón “Restablecer”, seguido de lo cual, en la misma página aparecerá un mensaje informativo indicando que se envió un mail para continuar el proceso de reestablecer dicha clave. Una vez en el mail recibido, se deberá hacer click en un link de validación que nos redirigirá a una página para el Formulario de Reestablecer Contraseña, en el que se deberá cargar la vieja y la nueva clave. Finalmente haciendo click en el botón “Aceptar”, se nos dirigirá a la página de Inicio y se podrá iniciar sesión con la nueva clave.
