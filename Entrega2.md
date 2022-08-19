@@ -1,9 +1,8 @@
 # TP_Grupo1_IngWeb
 ## Entrega2 - 2022
-### Flujo de estados y flujo de páginas de usuarios:
 
-#### Flujo de estados de usuarios:
-![](https://drive.google.com/file/d/1lj1_BvbH9wvkpmNpRSK7M6hpN5h1tM7M/view?usp=sharing)
+### Flujo de estados de usuarios:
+![Flujo de estados de usuario](https://user-images.githubusercontent.com/63884158/185599377-16d59285-0d97-4ec3-8c2d-e8056fd53235.png)
 
 ##### Aclaración sobre los estados de usuario:
 * No registrado: el usuario podrá ver eventos y perfiles pero no interactuar con los mismos (no puede crearse el perfil de emprendedor, ni dejar comentarios en los eventos o valorar otros perfiles).
@@ -12,8 +11,9 @@
 * Suspendido: al usuario se le han limitado las funcionalidades, como si no estuviera registrado. Esta suspensión fue por parte del administrador, tras observar un comportamiento inadecuado y repetitivo en el sitio (como comentarios ofensivos).
 * Eliminado: el usuario decide darse de baja del sitio, es decir, elimina su cuenta, por lo tanto si vuelve a ingresar al sitio, pasará al estado no registrado nuevamente.
 
-#### Flujo de páginas de registración y activación de usuarios:
-![](https://drive.google.com/file/d/17ollYhxMhOmBF7DnvMQwibXoUnsSrEpy/view?usp=sharing)
+
+### Flujo de páginas de registración y activación de usuarios:
+![Flujo de páginas](https://user-images.githubusercontent.com/63884158/185599440-a70fd6ad-aa5c-4ecc-aa86-cc650835ac0d.png)
 
 ##### Aclaración sobre el proceso de Registración de Usuario:
 Una vez que el usuario accede al Formulario de Registración, carga los datos correctamente y hace click en el botón “Continuar”, seguido de lo cual, en la misma página aparecerá un mensaje informativo indicando que se envió un mail para continuar el proceso de validación de la cuenta. Una vez en el mail recibido, se deberá hacer click en un link de validación que nos redirigirá a la página de Inicio, donde el usuario ya podrá iniciar sesión normalmente.
