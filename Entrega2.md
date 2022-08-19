@@ -2,13 +2,13 @@
 ## Entrega2 - 2022
 
 ### Flujo de estados de usuarios:
-![Flujo de estados de usuario](https://user-images.githubusercontent.com/63884158/185599377-16d59285-0d97-4ec3-8c2d-e8056fd53235.png)
+![Flujo de estados de usuario](https://user-images.githubusercontent.com/63884158/185708000-87adb93f-a92d-4a86-9a5d-b152936706ba.png)
 
 ##### Aclaración sobre los estados de usuario:
 * No registrado: el usuario podrá ver eventos y perfiles pero no interactuar con los mismos (no puede crearse el perfil de emprendedor, ni dejar comentarios en los eventos o valorar otros perfiles).
 * Pendiente Validación: el usuario se ha registrado pero todavía no ha confirmado su cuenta mediante su correo electrónico.
 * Activo: el usuario ya ha confirmado su cuenta y puede realizar todas las funcionalidades que no podía cuando no estaba registrado (ver ítem no registrado).
-* Suspendido: al usuario se le han limitado las funcionalidades, como si no estuviera registrado. Esta suspensión fue por parte del administrador, tras observar un comportamiento inadecuado y repetitivo en el sitio (como comentarios ofensivos).
+* Suspendido: al usuario se le han limitado las funcionalidades, como si no estuviera registrado. Esta suspensión fue debido a que ha recibido 5 reportes sobre sus comentarios por parte de otros usuarios, lo que puede deberse a que incluían contenido ofensivo y/o inadecuado.
 * Eliminado: el usuario decide darse de baja del sitio, es decir, elimina su cuenta, por lo tanto si vuelve a ingresar al sitio, pasará al estado no registrado nuevamente.
 
 
