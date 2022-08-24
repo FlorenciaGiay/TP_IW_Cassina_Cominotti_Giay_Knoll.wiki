@@ -19,34 +19,33 @@ Además, mediante las listas de asistentes y los perfiles de los emprendedores, 
 ##### 1) Facebook / Instagram (perfil de Secretaría de Cultura de Rafaela y perfil de emprendedores):   
 
 VENTAJAS:    
-* Cualquier persona con acceso a Internet puede acceder al perfil de Secretaría o de los emprendedores.
 * Las publicaciones con información acerca de las ferias que hace Secretaría se pueden compartir en otras redes.
-* Los emprendedores pueden crear perfiles o páginas sobre su emprendimiento.
-* Se pueden crear eventos.   
+* Los emprendedores pueden crear páginas (además de perfiles) sobre su emprendimiento (Facebook).
+* Tienen aplicación móvil.   
 
 DESVENTAJAS:   
-* Para preguntar o hacer comentarios las personas deben estar registradas.
-* Se debe esperar a que la cuenta publique la información relevante sobre las ferias.
+* Al tener muchas otras funcionalidades, los usuarios pueden distraerse y/o olvidarse de su objetivo de obtener información sobre las ferias/emprendedores.
+* Como cualquier usuario puede crear eventos, esto puede generar información errónea y/o duplicada.
 * A la hora de buscar o conocer a los emprendedores de Rafaela es necesario saber el nombre de los mismos o bien tratar de encontrarlos mediante sus productos en Marketplace/Tienda.   
 
 ##### 2) Grupos de WhatsApp de emprendedores:
 
 VENTAJAS:
 * Facilidad para hacer consultas (desbloquear el celular, abrir WhatsApp y mandar un mensaje al grupo).
-* Acceso a los números de teléfono de los participantes del grupo (ventaja si se quieren hacer consultas, desventaja si se hacen llamadas en horarios inapropiados y fuera de lugar).
-* Control sobre quienes pueden mandar mensajes y quienes no.
+* Posibilidad de mandar audios y otros tipos de documentos (.docx, pdf, .xls, etc.).
+* Control sobre quienes pueden mandar mensajes y quienes no (los adminisitradores pueden configurar quien puede escibir por el grupo y quien no).
 
 DESVENTAJAS:
 * Solo pueden acceder los emprendedores y organizadores, pero no el resto de los ciudadanos.
 * La información se puede perder entre todos los mensajes.
-* No hay un control sobre el contenido de los mensajes que se manden.
+* No hay un control sobre el contenido de los mensajes que se manden (a menos que lo haga el administrador del grupo).
 
 ##### 3) Sitio web de la Municipalidad de Rafaela (https://rafaela.gob.ar/RegistroCultural/FAQ.aspx):
 
 VENTAJAS:
 * Abarca muchas áreas, no solo artesanos o emprendedores, sino también músicos y profesores, entre otros.
-* Permite el registro no solo como persona, sino también como grupo o institución, y distingue a los miembros por ello.
-* Contiene un índice con los miembros, permite hacer búsquedas por nombre y filtrar por persona, grupo, institución, así como por disciplina.
+* Incorpora la categoría persona/grupo/institución y permite aplicar filtros con ella.
+* Contiene un índice ordenado a partir de los nombres de los usuarios/grupos registrados.
 
 DESVENTAJAS:
 * No hay información acerca de las redes sociales de cada persona o institución.
@@ -97,18 +96,19 @@ DESVENTAJAS:
 * Usuario Administrador: persona encargada de publicar los eventos con la información correcta, dejar comentarios en los mismos (sobre todo para responder consultas) y controlar tanto los perfiles de los emprendedores como comentarios sobre estos eventos, eliminado aquellos que no considere aptos. 
  
 #### Perfiles de usuario:
-* Florencia Giay: tiene 23 años y hace poco decidió formar un emprendimiento de accesorios en macramé. Recientemente se enteró que suelen haber ferias barriales y decide acceder a nuestro sitio para informarse sobre estos eventos. De paso observa que puede crearse un perfil con su información e incorporar sus redes, por lo cual se registra y lo hace. También encuentra que hay un evento este próximo domingo, por lo cual decide ir, sumándose a la lista de asistentes de dicho evento.
-* Paula Cassina: tiene 40 años y es amiga de una emprendedora de velas aromáticas. Su amiga le comenta que quizás va a estar en una feria en la plaza de su barrio este próximo domingo. Es por ello que unos días antes del evento, Paula accede a nuestro sitio para visualizar la información del mismo y de paso chequear si ha confirmado su asistencia a través de la lista de asistentes. También descubre que puede acceder y buscar perfiles de una gran variedad de artesanos, por lo que se queda un buen rato buscando y filtrando otros emprendedores que también vendan velas.
-* Gonzalo Knoll: con 33 años, tiene ganas de pasar un domingo en familia por lo que decide entrar a nuestro sitio para chequear si hoy habrá alguna feria. Como tiene hijos, quiere saber si habrá castillos inflables para los niños, por lo cual deja un comentario haciendo esta pregunta, que tras unos minutos es contestado por el administrador del sitio.
-* Mauro Cominotti: con 28 años es administrador del sitio y tras consultar con la Secretaría de Cultura de Rafaela que va a ocurrir una próxima feria el tercer domingo del mes, decide crear y publicar un evento con toda la información relevada. De paso decide revisar los comentarios del evento más actual, respondiendo dudas y/o consultas.
+* Florencia Giay: tiene 23 años y hace poco decidió formar un emprendimiento de accesorios en macramé. Tiene conocimientos en informática y se suele conectar a sus redes todo el tiempo mediante su computadora y/o celular. Recientemente se enteró que suelen haber ferias barriales y decide acceder a nuestro sitio para informarse sobre estos eventos. De paso observa que puede crearse un perfil con su información e incorporar sus redes, por lo cual se registra y lo hace. También encuentra que hay un evento este próximo domingo, por lo cual decide ir, sumándose a la lista de asistentes de dicho evento.
+* Paula Cassina: tiene 50 años y es amiga de una emprendedora de velas aromáticas. No maneja fácilmente las computadoras, pero sabe abrir Chrome para navegar por Internet; además se le resulta más fácil el uso del celular que la computadora. Su amiga le comenta que quizás va a estar en una feria en la plaza de su barrio este próximo domingo. Es por ello que unos días antes del evento, Paula accede a nuestro sitio para visualizar la información del mismo y de paso chequear si ha confirmado su asistencia a través de la lista de asistentes. También descubre que puede acceder y buscar perfiles de una gran variedad de artesanos, por lo que se queda un buen rato buscando y filtrando otros emprendedores que también vendan velas.
+* Gonzalo Knoll: con 37 años, no es técnico pero tiene facilidad a la hora de usar computadoras, celulares y tablets (inclusive aprendió a configurar las tablets de cada uno de sus hijos). Gonza tiene ganas de pasar un domingo en familia por lo que decide entrar a nuestro sitio para chequear si hoy habrá alguna feria. Como tiene hijos, quiere saber si habrá castillos inflables para los niños, por lo cual deja un comentario haciendo esta pregunta, que tras unos minutos es contestado por el administrador del sitio.
+* Mauro Cominotti: con 28 años es administrador del sitio, y tiene conocimientos y experiencia sobre el manejo de redes, perfiles y sitios web. Afirma que prefiere usar la computadora antes que el celular. Tras consultar con la Secretaría de Cultura de Rafaela que va a ocurrir una próxima feria el tercer domingo del mes, decide crear y publicar un evento con toda la información relevada. De paso decide revisar los comentarios del evento más actual, respondiendo dudas y/o consultas.
 
 ### 4. Escenarios de uso: 
 #### Escenarios de uso principales:
 ##### 1- Publicar un evento:
 Cuando el administrador decide publicar un evento, debe ingresar al sitio a través de un navegador, ingresando el link del mismo. Luego, debe ingresar los datos de su cuenta y hace click en “Iniciar Sesión”. Una vez logueado, hace click en la sección “Eventos” y a continuación, sobre el botón “Publicar Evento”. Seguidamente, se abre una planilla de carga con campos a rellenar, que dicho administrador completa; finalmente, hace click en el botón “Publicar”, lo que hace que inmediatamente este evento aparezca en la sección mencionada.
  
-##### 2- Crearse un perfil de emprendedor:
-Cuando un emprendedor decide crearse un perfil, debe ingresar al sitio a través de un navegador, ingresando el link del mismo. Como para ello debe estar registrado, selecciona “Iniciar sesión” si ya lo está, o “Registrarse” si no es el caso. Si elige iniciar sesión, carga su correo y su contraseña y hace click en “Ingresar”, si elige registrarse, carga algunos datos de registro y una clave y hace click en “Continuar”. Una vez verificada la cuenta a través del correo, y/o una vez iniciada la sesión, el usuario ya puede crearse su perfil. A continuación hace click en el botón “Crear Perfil de Emprendedor”, lo que hace que se despliegue una planilla de carga con campos a rellenar, que es completada por el emprendedor. Finalmente, hace click en “Crear” para finalizar la creación de dicho perfil, el cual podrá editarse o actualizarse en cualquier momento.
+##### 2- Darse a conocer y mostrar su emprendimiento para llegar a más clientes:
+Para lograr esto, el emprendedor decide crearse un perfil y para ello debe ingresar al sitio a través de un navegador, ingresando el link del mismo. Como debe estar registrado, selecciona “Iniciar sesión” si ya lo está, o “Registrarse” si no es el caso. Si elige iniciar sesión, carga su correo y su contraseña y hace click en “Ingresar”, si elige registrarse, carga algunos datos de registro y una clave y hace click en “Continuar”. Una vez verificada la cuenta a través del correo, y/o una vez iniciada la sesión, el usuario ya puede crearse su perfil. A continuación hace click en el botón “Crear Perfil de Emprendedor”, lo que hace que se despliegue una planilla de carga con campos a rellenar, que es completada por el emprendedor. Finalmente, hace click en “Crear” para finalizar la creación de dicho perfil, el cual podrá editarse o actualizarse en cualquier momento.
+Una vez creado su perfil, decide compartirlo en su redes y además comenzar a participar de los eventos, anotanotándose en las listas de asistentes (punto 4).
  
 ##### 3- Buscar el perfil de un emprendedor:
 Cuando un usuario decide buscar el perfil de un emprendedor, debe ingresar al sitio a través de un navegador, ingresando el link del mismo. Luego, hace click en la sección “Emprendedores”, lo que lo lleva a visualizar un listado de algunos perfiles de emprendedores. Si no encuentra en esa lista al emprendedor que estaba buscando, puede tipear en la barra de búsqueda el nombre del mismo o puede filtrar dicha lista por rubro o categoría. Una vez localizado, hace click sobre el nombre del emprendedor y se le muestra el perfil completo. 
