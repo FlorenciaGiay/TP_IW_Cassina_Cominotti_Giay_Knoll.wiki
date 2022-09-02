@@ -7,12 +7,14 @@
 ### Flujos de estados:
 #### Flujo de estados del perfil de un emprendedor:
 ![flujo estados emprendedor - entrega 3](https://user-images.githubusercontent.com/63884158/188033157-1ea4192c-fdd3-45ba-afcc-f0d003330408.png)
+
 PARA IMPLEMENTAR:
 * Un perfil puede ser aceptado, o bien rechazado por el administrador, si este contiene material inapropiado u ofensivo para el sitio.
 * Si el administrador rechaza 3 veces el mismo perfil, automáticamente este se elimina.
 
 #### Flujo de estados de un evento:
 ![flujo estados eventos - entrega 3](https://user-images.githubusercontent.com/63884158/188033365-1bbe129e-57af-4480-bf6c-c7cad8d90d26.png)
+
 (A CUMPLIR EN LAS PRÓXIMAS ENTREGAS)
 
 ### Flujos de páginas:
