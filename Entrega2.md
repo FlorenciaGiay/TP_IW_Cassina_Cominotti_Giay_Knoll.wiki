@@ -2,7 +2,7 @@
 ## Entrega2 - 2022
 
 ### Flujo de estados de usuarios:
-![Flujo de estados de usuario](https://user-images.githubusercontent.com/63884158/185708490-0796f04d-1682-4acb-8c27-4a8491607279.png)
+![flujo-estados-usuario - entrega 2 - correcciones](https://user-images.githubusercontent.com/63884158/189089137-0db8a174-3d6c-4e5b-8519-8ae5fc44500a.png)
 
 ##### Aclaración sobre los estados de usuario:
 * No registrado: el usuario podrá ver eventos y perfiles pero no interactuar con los mismos (no puede crearse el perfil de emprendedor, ni dejar comentarios en los eventos o valorar otros perfiles).
